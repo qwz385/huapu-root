@@ -1,1 +1,6 @@
-{"versionCode": 20, "versionName": "2.9", "apkUrl": "https://huapuroot.us.ci/HuaPu-AI.apk", "notes": "操控修复：常驻绑定 root 服务不再绑不上；点击时监控条真移除不挡触摸；点搜索进页直接输入，不重复点"}
+{
+  "versionCode": 31,
+  "versionName": "4.0",
+  "apkUrl": "https://huapuroot.us.ci/HuaPu-AI.apk",
+  "notes": "直连假活自愈、没确认自动重发、暂停残留不冻新消息"
+}
